@@ -37,5 +37,4 @@ npm run preview
 ## Update the portfolio
 
 - Edit project descriptions, skills, visuals, and social links in `src/data/portfolio.js`.
-- Add portfolio images under `public/assets/portfolio/` and reference them with `/assets/portfolio/<filename>`.
-
+- Add portfolio images under `public/portfolio/` and reference them with `/portfolio/<filename>`.
